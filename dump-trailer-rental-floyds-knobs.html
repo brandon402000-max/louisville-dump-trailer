@@ -68,6 +68,12 @@ button.go:hover{background:var(--ink);color:var(--hazard)}
 .steps h3::before{content:counter(s) ". ";color:var(--hazard)}
 .steps p{margin:8px 0 0;color:#D8D6D0}
 
+.shots{padding:40px 0 0}
+.shots .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.shots figure{margin:0;border:3px solid var(--ink);background:var(--ink)}
+.shots img{display:block;width:100%;height:210px;object-fit:cover}
+.shots figcaption{font-family:var(--display);font-weight:700;font-size:20px;text-transform:uppercase;letter-spacing:.03em;color:var(--hazard);padding:8px 12px}
+
 .info{padding:46px 0}
 .info .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
 .info h2{font-size:clamp(30px,5vw,44px);font-weight:900;margin-bottom:14px}
@@ -94,6 +100,8 @@ footer p{margin:0 0 6px;max-width:70ch}
   .card{box-shadow:5px 5px 0 var(--ink)}
   .steps{grid-template-columns:1fr}
   .info .wrap{grid-template-columns:1fr}
+  .shots .wrap{grid-template-columns:1fr}
+  .shots img{height:200px}
   .top a.cta{display:none}
   body{padding-bottom:64px}
   .bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20;border-top:3px solid var(--ink)}
@@ -186,6 +194,14 @@ footer p{margin:0 0 6px;max-width:70ch}
       <div><h3>It gets dropped off</h3><p>The trailer is parked where you want it: driveway, alley or job site.</p></div>
       <div><h3>You fill it, it leaves</h3><p>Load it at your pace. When you are done, it is hauled off and dumped for you.</p></div>
     </div>
+  </div>
+</section>
+
+<section class="shots" aria-label="Jobs a dump trailer is used for">
+  <div class="wrap">
+    <figure><img src="https://images.pexels.com/photos/33501308/pexels-photo-33501308.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Roofers tearing off an old roof, with shingle debris on tarps around the house" width="900" height="600" loading="lazy"><figcaption>Roof tear-offs</figcaption></figure>
+    <figure><img src="https://images.pexels.com/photos/8488031/pexels-photo-8488031.jpeg?auto=compress&cs=tinysrgb&w=900" alt="A room gutted to the studs during a remodel" width="900" height="675" loading="lazy"><figcaption>Remodel debris</figcaption></figure>
+    <figure><img src="https://images.pexels.com/photos/34304714/pexels-photo-34304714.jpeg?auto=compress&cs=tinysrgb&w=900" alt="A house mid re-roof with old roofing piled on the lawn" width="900" height="600" loading="lazy"><figcaption>Whole-house cleanups</figcaption></figure>
   </div>
 </section>
 
