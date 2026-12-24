@@ -18,7 +18,7 @@ slug = lambda t: 'dump-trailer-rental-' + re.sub(r'[^a-z]+', '-', t.lower()).str
 FAQ = [
  ('What can not go in the trailer?', 'Paint, solvents and chemicals, tires, batteries, propane tanks, fuel, asbestos and medical waste. Landfills turn these away. Ask on the call where to take them.'),
  ('Will it hurt my driveway?', 'A trailer sits on rubber tires, not steel rails, so it is easier on concrete and asphalt than a roll-off dumpster.'),
- ('Can I load concrete, dirt or rock?', 'Yes, but heavy material has a weight limit, so the trailer can not be filled to the top. Say what you are loading when you ask for a price and the quote will match the load.'),
+ ('Can I load concrete, dirt or rock?', 'Yes, but heavy material has a weight limit, so the trailer can not be filled to the top. A typical trailer takes about 3 yards of gravel or broken concrete, or 3 to 4 yards of dirt. Say what you are loading when you ask for a price and the quote will match the load.'),
  ('How long can I keep it?', 'Tell us how many days you need when you ask for your price. The rental length is set before drop-off, so there are no surprises.'),
  ('Do I need a permit?', 'Not on your own driveway or lot. If it has to sit on the street, your city may require a permit, so ask before drop-off.'),
 ]

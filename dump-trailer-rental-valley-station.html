@@ -74,6 +74,20 @@ button.go:hover{background:var(--ink);color:var(--hazard)}
 .shots img{display:block;width:100%;height:210px;object-fit:cover}
 .shots figcaption{font-family:var(--display);font-weight:700;font-size:20px;text-transform:uppercase;letter-spacing:.03em;color:var(--hazard);padding:8px 12px}
 
+.size{padding:46px 0 0}
+.size h2{font-size:clamp(30px,5vw,44px);font-weight:900;margin-bottom:6px}
+.size .sub{margin:0 0 18px;color:#2c2f33;max-width:60ch}
+.specs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 18px}
+.specs div{background:var(--ink);color:#fff;padding:14px 16px;border-left:8px solid var(--hazard)}
+.specs b{display:block;font-family:var(--display);font-weight:900;font-size:34px;line-height:1;color:var(--hazard);text-transform:uppercase}
+.specs span{font-size:14px}
+.load{width:100%;border-collapse:collapse;background:#fff;border:3px solid var(--ink)}
+.load th,.load td{text-align:left;padding:11px 14px;border-bottom:1px solid #d5d2cb;vertical-align:top}
+.load thead th{background:var(--hazard);font-family:var(--display);font-weight:900;font-size:19px;text-transform:uppercase;letter-spacing:.03em;border-bottom:3px solid var(--ink)}
+.load td:first-child{font-weight:700}
+.load tr:last-child td{border-bottom:0}
+.size .fine{margin-top:12px}
+
 .info{padding:46px 0}
 .info .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
 .info h2{font-size:clamp(30px,5vw,44px);font-weight:900;margin-bottom:14px}
@@ -101,6 +115,8 @@ footer p{margin:0 0 6px;max-width:70ch}
   .steps{grid-template-columns:1fr}
   .info .wrap{grid-template-columns:1fr}
   .shots .wrap{grid-template-columns:1fr}
+  .specs{grid-template-columns:1fr}
+  .load th,.load td{padding:10px 10px;font-size:15px}
   .shots img{height:200px}
   .top a.cta{display:none}
   body{padding-bottom:64px}
@@ -110,7 +126,7 @@ footer p{margin:0 0 6px;max-width:70ch}
   .bar .text{background:var(--ink);color:var(--hazard)}
 }
 </style>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Service","serviceType":"Dump trailer rental","name":"Louisville Dump Trailer","url":"https://louisvilledumptrailer.com/","provider":{"@type":"Organization","name":"Louisville Dump Trailer","telephone":"+15022648454","url":"https://louisvilledumptrailer.com/"},"areaServed":["Valley Station, KY","Jefferson County, KY"]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What can not go in the trailer?","acceptedAnswer":{"@type":"Answer","text":"Paint, solvents and chemicals, tires, batteries, propane tanks, fuel, asbestos and medical waste. Landfills turn these away. Ask on the call where to take them."}},{"@type":"Question","name":"Will it hurt my driveway?","acceptedAnswer":{"@type":"Answer","text":"A trailer sits on rubber tires, not steel rails, so it is easier on concrete and asphalt than a roll-off dumpster."}},{"@type":"Question","name":"Can I load concrete, dirt or rock?","acceptedAnswer":{"@type":"Answer","text":"Yes, but heavy material has a weight limit, so the trailer can not be filled to the top. Say what you are loading when you ask for a price and the quote will match the load."}},{"@type":"Question","name":"How long can I keep it?","acceptedAnswer":{"@type":"Answer","text":"Tell us how many days you need when you ask for your price. The rental length is set before drop-off, so there are no surprises."}},{"@type":"Question","name":"Do I need a permit?","acceptedAnswer":{"@type":"Answer","text":"Not on your own driveway or lot. If it has to sit on the street, your city may require a permit, so ask before drop-off."}}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Service","serviceType":"Dump trailer rental","name":"Louisville Dump Trailer","url":"https://louisvilledumptrailer.com/","provider":{"@type":"Organization","name":"Louisville Dump Trailer","telephone":"+15022648454","url":"https://louisvilledumptrailer.com/"},"areaServed":["Valley Station, KY","Jefferson County, KY"]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What can not go in the trailer?","acceptedAnswer":{"@type":"Answer","text":"Paint, solvents and chemicals, tires, batteries, propane tanks, fuel, asbestos and medical waste. Landfills turn these away. Ask on the call where to take them."}},{"@type":"Question","name":"Will it hurt my driveway?","acceptedAnswer":{"@type":"Answer","text":"A trailer sits on rubber tires, not steel rails, so it is easier on concrete and asphalt than a roll-off dumpster."}},{"@type":"Question","name":"Can I load concrete, dirt or rock?","acceptedAnswer":{"@type":"Answer","text":"Yes, but heavy material has a weight limit, so the trailer can not be filled to the top. A typical trailer takes about 3 yards of gravel or broken concrete, or 3 to 4 yards of dirt. Say what you are loading when you ask for a price and the quote will match the load."}},{"@type":"Question","name":"How long can I keep it?","acceptedAnswer":{"@type":"Answer","text":"Tell us how many days you need when you ask for your price. The rental length is set before drop-off, so there are no surprises."}},{"@type":"Question","name":"Do I need a permit?","acceptedAnswer":{"@type":"Answer","text":"Not on your own driveway or lot. If it has to sit on the street, your city may require a permit, so ask before drop-off."}}]}]</script>
 </head>
 <body>
 
@@ -150,7 +166,7 @@ footer p{margin:0 0 6px;max-width:70ch}
           </label>
           <button class="go" type="submit">Get my price</button>
           <p id="formNote" role="status" aria-live="polite"></p>
-          <p class="fine">Your number is used only to quote this job.</p>
+          <p class="fine">Requests taken 24/7. Your number is used only to quote this job.</p>
         </form>
         <div class="or">
           <a href="tel:+15022648454">Call <span class="nw">(502) 264-8454</span></a>
@@ -205,6 +221,30 @@ footer p{margin:0 0 6px;max-width:70ch}
   </div>
 </section>
 
+<section class="size" id="size">
+  <div class="wrap">
+    <h2>Size and load guide</h2>
+    <p class="sub">Light loads fill the trailer to the top. Heavy loads hit the weight limit first, so they ride lower. Here is what a typical 7 x 12 dump trailer takes in one trip.</p>
+    <div class="specs">
+      <div><b>7 x 12 ft</b><span>bed, with 2 ft sides</span></div>
+      <div><b>About 6 yards</b><span>level full, close to 3 pickup loads</span></div>
+      <div><b>About 4 tons</b><span>typical weight limit</span></div>
+    </div>
+    <table class="load">
+      <thead><tr><th scope="col">What you are loading</th><th scope="col">One trailer holds about</th></tr></thead>
+      <tbody>
+        <tr><td>Household junk, furniture</td><td>A full trailer, 6 yards</td></tr>
+        <tr><td>Remodel debris, drywall, lumber</td><td>A full trailer, 6 yards</td></tr>
+        <tr><td>Brush, limbs, yard waste</td><td>A full trailer, 6 yards</td></tr>
+        <tr><td>Roof shingles, one layer</td><td>20 squares, a 2,000 sq ft roof</td></tr>
+        <tr><td>Dirt</td><td>3 to 4 yards, a little over half full</td></tr>
+        <tr><td>Gravel, brick, broken concrete</td><td>3 yards, half full</td></tr>
+      </tbody>
+    </table>
+    <p class="fine">Figures are typical. Wet material weighs more. The exact limit for your load comes with your price.</p>
+  </div>
+</section>
+
 <section class="info">
   <div class="wrap">
     <div>
@@ -223,7 +263,7 @@ footer p{margin:0 0 6px;max-width:70ch}
       <div class="faq">
         <div><h3>What can not go in the trailer?</h3><p>Paint, solvents and chemicals, tires, batteries, propane tanks, fuel, asbestos and medical waste. Landfills turn these away. Ask on the call where to take them.</p></div>
         <div><h3>Will it hurt my driveway?</h3><p>A trailer sits on rubber tires, not steel rails, so it is easier on concrete and asphalt than a roll-off dumpster.</p></div>
-        <div><h3>Can I load concrete, dirt or rock?</h3><p>Yes, but heavy material has a weight limit, so the trailer can not be filled to the top. Say what you are loading when you ask for a price and the quote will match the load.</p></div>
+        <div><h3>Can I load concrete, dirt or rock?</h3><p>Yes, but heavy material has a weight limit, so the trailer can not be filled to the top. A typical trailer takes about 3 yards of gravel or broken concrete, or 3 to 4 yards of dirt. Say what you are loading when you ask for a price and the quote will match the load.</p></div>
         <div><h3>How long can I keep it?</h3><p>Tell us how many days you need when you ask for your price. The rental length is set before drop-off, so there are no surprises.</p></div>
         <div><h3>Do I need a permit?</h3><p>Not on your own driveway or lot. If it has to sit on the street, your city may require a permit, so ask before drop-off.</p></div>
       </div>
