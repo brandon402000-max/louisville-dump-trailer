@@ -52,6 +52,8 @@ a{color:inherit}
 form{display:grid;gap:12px}
 label{font-weight:700;font-size:14px;display:grid;gap:5px}
 input{font:inherit;padding:13px 12px;border:2px solid var(--ink);border-radius:3px;background:#fff;color:var(--ink);width:100%}
+select{font:inherit;padding:13px 12px;border:2px solid var(--ink);border-radius:3px;background:#fff;color:var(--ink);width:100%}
+select{appearance:auto;background:#fff}
 button.go{font-family:var(--display);font-weight:900;font-size:26px;text-transform:uppercase;letter-spacing:.03em;background:var(--hazard);color:var(--ink);border:3px solid var(--ink);padding:12px;cursor:pointer;border-radius:3px}
 button.go:hover{background:var(--ink);color:var(--hazard)}
 #formNote{margin:0;font-size:15px;font-weight:600}
@@ -147,7 +149,7 @@ footer p{margin:0 0 6px;max-width:70ch}
     <div class="h-form">
       <div class="card" id="quote">
         <h2>Get today's price</h2>
-        <p class="sub">Three boxes. You get a call back with one price and a drop-off time.</p>
+        <p class="sub">Five quick answers. You get a call back with one price and a drop-off time.</p>
         <form id="quoteForm" action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="f8f3cb5e-efa0-400b-ad35-1300b1f592f8">
           <input type="hidden" name="subject" value="New dump trailer request: Valley Station, KY">
@@ -163,6 +165,26 @@ footer p{margin:0 0 6px;max-width:70ch}
           </label>
           <label for="fTown">Town or ZIP
             <input id="fTown" name="town" autocomplete="postal-code" value="Valley Station, KY" required>
+          </label>
+          <label for="fLoad">What are you loading?
+            <select id="fLoad" name="loading" required>
+              <option value="">Pick one</option>
+              <option>Household junk or furniture</option>
+              <option>Remodel debris</option>
+              <option>Roof shingles</option>
+              <option>Yard waste or brush</option>
+              <option>Dirt, gravel or concrete</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label for="fWhen">When do you need it?
+            <select id="fWhen" name="when" required>
+              <option value="">Pick one</option>
+              <option>Today or tomorrow</option>
+              <option>This week</option>
+              <option>Next week or later</option>
+              <option>Just pricing it</option>
+            </select>
           </label>
           <button class="go" type="submit">Get my price</button>
           <p id="formNote" role="status" aria-live="polite"></p>

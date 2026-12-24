@@ -84,3 +84,4 @@ open(f'{OUT}/.nojekyll', 'w').write('')
 open(f'{OUT}/google8c56d00538b4f3ac.html', 'w').write('google-site-verification: google8c56d00538b4f3ac.html')  # Google Search Console ownership file, keep
 open(f'{OUT}/favicon.svg', 'w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="8" fill="#17181A"/><rect x="8" y="22" width="40" height="16" fill="#F5B700"/><path d="M48 36h10" stroke="#F5B700" stroke-width="4" stroke-linecap="round"/><circle cx="22" cy="44" r="6" fill="#F5B700"/><circle cx="36" cy="44" r="6" fill="#F5B700"/></svg>\n')
 print('built', len(urls) + 2, 'pages')
+open(f'{OUT}/7c1e5a0b9d3f4e6a8b2c4d6e8f0a1b3c.txt', 'w').write('7c1e5a0b9d3f4e6a8b2c4d6e8f0a1b3c')  # IndexNow key file for Bing, keep
