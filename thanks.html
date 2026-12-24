@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Louisville Dump Trailer Rental | Dropped Off and Hauled Away</title>
+<meta name="description" content="Dump trailer rental in Louisville, KY and Southern Indiana. Dropped in your driveway, you fill it, it gets hauled off. Get a price in 30 seconds.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: job-site signage. Heavy condensed headline, hazard stripe as the one loud element, quote form always first. Single theme by choice. */
+:root{--concrete:#E8E6E1;--paper:#F7F6F3;--ink:#17181A;--steel:#4B5560;--hazard:#F5B700;--line:#C9C6BF;--display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--concrete);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:var(--display);text-transform:uppercase;line-height:.95;margin:0;text-wrap:balance;letter-spacing:.01em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--ink);color:var(--paper)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.brand{font-family:var(--display);font-weight:900;font-size:26px;text-transform:uppercase;letter-spacing:.03em}
+.brand span{color:var(--hazard)}
+.top a.cta{background:var(--hazard);color:var(--ink);text-decoration:none;font-weight:700;padding:9px 16px;border-radius:3px}
+.hdr{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.top a.tel{color:var(--paper);font-weight:700;text-decoration:none;font-size:18px}
+.stripe{height:16px;background:repeating-linear-gradient(-45deg,var(--hazard) 0 22px,var(--ink) 22px 44px)}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" style="text-decoration:none;color:inherit">Louisville <span>Dump Trailer</span></a>
+    <div class="hdr"><a class="tel" href="tel:+15022648454">(502) 264-8454</a><a class="cta" href="#quote">Get my price</a></div>
+  </div>
+</header>
+<div class="stripe" aria-hidden="true"></div>
+
+<style>
+.hero{padding:36px 0 44px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:start}
+.hero h1{font-size:clamp(46px,9vw,92px);font-weight:900}
+.hero h1 em{font-style:normal;background:var(--hazard);padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero p.lead{font-size:20px;max-width:34ch;margin:18px 0 0}
+.ticks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:8px;font-weight:600}
+.ticks li{padding-left:26px;position:relative}
+.ticks li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;background:var(--hazard);border:2px solid var(--ink)}
+.card{background:var(--paper);border:3px solid var(--ink);padding:22px;box-shadow:8px 8px 0 var(--ink)}
+.card h2{font-size:34px;font-weight:900}
+.card p.sub{margin:6px 0 16px;color:var(--steel);font-size:15px}
+form{display:grid;gap:12px}
+label{font-weight:700;font-size:14px;display:grid;gap:5px}
+input,select{font:inherit;padding:12px;border:2px solid var(--ink);border-radius:3px;background:#fff;color:var(--ink);width:100%}
+button.go{font-family:var(--display);font-weight:900;font-size:26px;text-transform:uppercase;letter-spacing:.03em;background:var(--hazard);color:var(--ink);border:3px solid var(--ink);padding:12px;cursor:pointer;border-radius:3px}
+button.go:hover{background:var(--ink);color:var(--hazard)}
+#formNote{margin:0;font-size:15px;font-weight:600;min-height:1.4em}
+@media (max-width:780px){.hero .wrap{grid-template-columns:1fr}.card{box-shadow:5px 5px 0 var(--ink)}}
+</style>
+<section class="hero"><div class="wrap" style="display:block">
+<h1>Got it. <em>Thanks.</em></h1>
+<p class="lead" style="max-width:40ch">Your request is in. You will get a call back with a price and a drop-off time. Need it sooner? Call <a href="tel:+15022648454">(502) 264-8454</a>.</p>
+<p style="margin-top:22px"><a href="/">Back to the home page</a></p></div></section>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){
+  var need=['fName','fPhone','fTown'].filter(function(id){return !document.getElementById(id).value.trim()});
+  if(need.length){e.preventDefault();document.getElementById('formNote').textContent='Add your name, phone and town so a price can be sent back.';document.getElementById(need[0]).focus()}
+});
+</script>
+</body>
+</html>
