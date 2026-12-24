@@ -124,13 +124,13 @@ footer p{margin:0 0 6px;max-width:70ch}
       <div class="card" id="quote">
         <h2>Get today's price</h2>
         <p class="sub">Three boxes. You get a call back with one price and a drop-off time.</p>
-        <form id="quoteForm" action="https://formsubmit.co/quotes@louisvilledumptrailer.com" method="POST">
-          <input type="hidden" name="_subject" value="New dump trailer request: Floyds Knobs, IN">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_next" value="https://louisvilledumptrailer.com/thanks.html">
+        <form id="quoteForm" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="f8f3cb5e-efa0-400b-ad35-1300b1f592f8">
+          <input type="hidden" name="subject" value="New dump trailer request: Floyds Knobs, IN">
+          <input type="hidden" name="from_name" value="Louisville Dump Trailer site">
+          <input type="hidden" name="redirect" value="https://louisvilledumptrailer.com/thanks.html">
           <input type="hidden" name="page" value="dump-trailer-rental-floyds-knobs.html">
-          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
           <label for="fName">Name
             <input id="fName" name="name" autocomplete="name" required>
           </label>
